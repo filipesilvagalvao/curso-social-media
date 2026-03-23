@@ -1,0 +1,26 @@
+.scroll {
+    margin-top: 84.5vh;
+    margin-inline: auto;
+    overflow: hidden;
+    height: calc(100vh - 90vh);
+}
+
+.scroll__container {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    gap: 10px;
+    width: max-content;
+    animation: infiniteScroll 60s linear infinite;
+}
+
+.scroll__item {
+    font-family: "Archivo Black", sans-serif;
+    white-space: nowrap;
+}
+
+@keyframes infiniteScroll {
+    to {
+        translate: calc(-50%);
+    }
+}

@@ -1,0 +1,30 @@
+.about {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+}
+
+.about::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    height: 1.3px;
+    width: 100%;
+    background: #1a1a1a;
+    background: linear-gradient(270deg, rgba(76, 148, 177, 0.103) 6%, rgb(76, 148, 177) 52%, rgba(76, 148, 177, 0.096) 92%);
+}
+
+.about__title {
+    text-align: center;
+    font-size: min(4rem, 8vw);
+}
+
+.about__container {
+    h3 {
+        font-family: "Archivo Black", sans-serif;
+        letter-spacing: 2px;
+    }
+}
